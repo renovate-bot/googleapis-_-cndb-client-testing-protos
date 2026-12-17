@@ -162,9 +162,9 @@ google-cloud-core==2.3.2 \
     # via
     #   -r requirements.in
     #   google-cloud-storage
-google-cloud-storage==2.7.0 \
-    --hash=sha256:1ac2d58d2d693cb1341ebc48659a3527be778d9e2d8989697a2746025928ff17 \
-    --hash=sha256:f78a63525e72dd46406b255bbdf858a22c43d6bad8dc5bdeb7851a42967e95a1
+google-cloud-storage==3.18.2 \
+    --hash=sha256:18ca009b2b2d620a392651b66417d52e8111a6a14ecfdf5374f237d3463bca14 \
+    --hash=sha256:dd34504c126b0bbbd6111b2377dd61aa338a95d31347b523a644821a1b634467
     # via
     #   -r requirements.in
     #   gcp-docuploader
